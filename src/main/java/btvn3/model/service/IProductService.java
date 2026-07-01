@@ -6,4 +6,8 @@ import java.util.List;
 
 public interface IProductService {
     List<Product> getAllProducts();
+    Product findById(Integer id);
+    Product addProduct(Product product);
+    Product updateProduct(Integer id, Product product);
+    void deleteProduct(Integer id);
 }
